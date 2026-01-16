@@ -1,0 +1,26 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# data and models
+*.csv
+*.pkl
+models/
+data/raw/
+data/processed/
+
+
+# virtual environment
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# python
+__pycache__/
+*.pyc
+
+# models / data if large
+models/*.pkl
+data/raw/*
