@@ -24,3 +24,4 @@ __pycache__/
 # models / data if large
 models/*.pkl
 data/raw/*
+data/*.json
