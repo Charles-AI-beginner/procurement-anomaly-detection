@@ -38,7 +38,7 @@ The system ranks contracts based on risk and provides explanations through an in
   ## Screenshots
 
 ![Dashboard](assets/image.png)
-![Ranked Risk List](assets/image copy.png)
-![Supplier Win Ratio](assets/image copy 2.png)
-![RiskScore Distribution](assets/image copy 3.png)
-![Contract Details](assets/image copy 4.png)
+![Ranked Risk List](assets/RiskRank.png)
+![Supplier Win Ratio](assets/SupplierWinRatio.png)
+![RiskScore Distribution](assets/RiskScore.png)
+![Contract Details](assets/ContractDetails.png)
