@@ -10,10 +10,10 @@ st.set_page_config(layout="wide")
 # st.write(f"I like {x} too!!")
 
 def load_models():
-    lr = pickle.load(open("/Users/priyanshuari/Fraud Detection Model/models/logistic_model.pkl","rb"))
-    iforest = pickle.load(open("/Users/priyanshuari/Fraud Detection Model/models/isolation_forest.pkl","rb"))
-    lr_scaler = pickle.load(open("/Users/priyanshuari/Fraud Detection Model/models/lr_scaler.pkl","rb"))
-    if_scaler = pickle.load(open("/Users/priyanshuari/Fraud Detection Model/models/if_scaler.pkl","rb"))
+    lr = pickle.load(open("../models/logistic_model.pkl","rb"))
+    iforest = pickle.load(open("../models/isolation_forest.pkl","rb"))
+    lr_scaler = pickle.load(open("../models/lr_scaler.pkl","rb"))
+    if_scaler = pickle.load(open("../models/if_scaler.pkl","rb"))
     
     return lr,iforest,lr_scaler,if_scaler
 
