@@ -4,7 +4,7 @@ Procurement anomaly detection system that identifies potentially suspicious publ
 
 ## Live Demo
 
-Streamlit App: https://your-app-url.streamlit.app
+Streamlit App: [https://your-app-url.streamlit.app](https://procurement-anomaly-detection-4gugap6vqsprllhq9dr5tc.streamlit.app/)
 
 ## Overview
 
