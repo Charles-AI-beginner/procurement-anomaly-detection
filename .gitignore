@@ -4,6 +4,7 @@ __pycache__/
 
 # data and models
 *.csv
+
 data/raw/
 data/processed/
 
@@ -19,7 +20,6 @@ venv/
 __pycache__/
 *.pyc
 
-# models / data if large
-models/*.pkl
+#  data 
 data/raw/*
 data/*.json
