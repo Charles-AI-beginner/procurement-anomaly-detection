@@ -2,6 +2,7 @@ import streamlit as st
 import pickle
 import pandas as pd
 import matplotlib.pyplot as plt
+from pathlib import Path
 
 st.set_page_config(layout="wide")
 
@@ -9,13 +10,15 @@ st.set_page_config(layout="wide")
 # x = st.text_input("Favourite game?")
 # st.write(f"I like {x} too!!")
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+
 def load_models():
-    lr = pickle.load(open("../models/logistic_model.pkl","rb"))
-    iforest = pickle.load(open("../models/isolation_forest.pkl","rb"))
-    lr_scaler = pickle.load(open("../models/lr_scaler.pkl","rb"))
-    if_scaler = pickle.load(open("../models/if_scaler.pkl","rb"))
-    
-    return lr,iforest,lr_scaler,if_scaler
+    lr = pickle.load(open(BASE_DIR / "models" / "logistic_model.pkl", "rb"))
+    iforest = pickle.load(open(BASE_DIR / "models" / "isolation_forest.pkl", "rb"))
+    lr_scaler = pickle.load(open(BASE_DIR / "models" / "lr_scaler.pkl", "rb"))
+    if_scaler = pickle.load(open(BASE_DIR / "models" / "if_scaler.pkl", "rb"))
+
+    return lr, iforest, lr_scaler, if_scaler
 
 lr_model, if_model, lr_scaler, if_scaler = load_models()
 
