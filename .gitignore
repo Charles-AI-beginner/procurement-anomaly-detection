@@ -4,8 +4,6 @@ __pycache__/
 
 # data and models
 *.csv
-*.pkl
-models/
 data/raw/
 data/processed/
 
